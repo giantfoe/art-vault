@@ -1,0 +1,173 @@
+.addArtworkContainer {
+  padding-top: var(--space-12);
+  padding-bottom: var(--space-20);
+  max-width: 800px;
+}
+
+.header {
+  margin-bottom: var(--space-10);
+  padding-bottom: var(--space-6);
+  border-bottom: 2px solid var(--primary-container);
+}
+
+.backLink {
+  display: inline-block;
+  font-family: var(--font-label);
+  font-size: var(--label-md);
+  color: var(--on-surface-variant);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  text-decoration: none;
+  margin-bottom: var(--space-8);
+  transition: color var(--transition-fast);
+}
+
+.backLink:hover {
+  color: var(--primary);
+}
+
+.formContainer {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-12);
+}
+
+.formSection {
+  background: var(--surface-container-lowest);
+  padding: var(--space-8);
+  border: 1px solid var(--surface-variant);
+}
+
+.formSection h2 {
+  margin-bottom: var(--space-6);
+  padding-bottom: var(--space-4);
+  border-bottom: 1px solid var(--surface-variant);
+}
+
+.formGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-6);
+}
+
+.formGroup {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.fullWidth {
+  grid-column: 1 / -1;
+}
+
+.textareaField {
+  resize: vertical;
+  min-height: 120px;
+}
+
+.imageUploadArea {
+  border: 2px dashed var(--outline-variant);
+  border-radius: 4px;
+  padding: var(--space-12) var(--space-6);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-4);
+  background: var(--surface-container-low);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.imageUploadArea:hover {
+  border-color: var(--primary);
+  background: rgba(0, 48, 22, 0.02);
+}
+
+.uploadIcon {
+  color: var(--outline);
+  margin-bottom: var(--space-2);
+}
+
+.listingTypeToggle {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-4);
+  margin-bottom: var(--space-8);
+}
+
+.typeCard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  padding: var(--space-6);
+  border: 1px solid var(--outline-variant);
+  border-radius: 4px;
+  cursor: pointer;
+  background-color: var(--surface);
+  transition: all var(--transition-fast);
+  text-align: center;
+}
+
+.typeCard:hover {
+  border-color: var(--outline);
+}
+
+.selectedType {
+  border-color: var(--primary);
+  background-color: rgba(0, 48, 22, 0.02);
+  box-shadow: 0 0 0 1px var(--primary);
+}
+
+.priceInputWrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.currencySymbol {
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--on-surface-variant);
+  font-family: var(--font-body);
+}
+
+.priceInput {
+  padding-left: var(--space-6);
+}
+
+.formActions {
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--space-4);
+  margin-top: var(--space-8);
+  padding-top: var(--space-6);
+  border-top: 1px solid var(--surface-variant);
+}
+
+@media (max-width: 768px) {
+  .formGrid {
+    grid-template-columns: 1fr;
+  }
+  
+  .fullWidth {
+    grid-column: 1;
+  }
+  
+  .listingTypeToggle {
+    grid-template-columns: 1fr;
+  }
+}
+
+.mt-1 {
+  margin-top: var(--space-1);
+}
+
+.mt-2 {
+  margin-top: var(--space-2);
+}

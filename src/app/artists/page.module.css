@@ -1,0 +1,52 @@
+.page { padding-top: 80px; padding-bottom: var(--space-16); }
+.header { padding: var(--space-12) 0 var(--space-10); background: var(--surface); }
+.pageLabel { color: var(--gold); display: block; margin-bottom: var(--space-2); }
+.pageTitle { font-family: var(--font-headline); font-size: var(--display-lg); font-weight: 400; line-height: 1.1; letter-spacing: -0.02em; margin-bottom: var(--space-3); }
+.pageSub { font-size: var(--body-lg); color: var(--on-surface-variant); max-width: 600px; line-height: 1.6; }
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-6);
+  padding-top: var(--space-8);
+}
+
+.card {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+  transition: transform var(--transition-base);
+}
+.card:hover { transform: translateY(-4px); }
+
+.cardImage { position: relative; overflow: hidden; aspect-ratio: 4 / 5; background: var(--surface-container); }
+.photo { width: 100%; height: 100%; object-fit: cover; transition: transform var(--transition-slow); }
+.card:hover .photo { transform: scale(1.03); }
+.cardOverlay {
+  position: absolute; inset: 0; background: rgba(0, 48, 22, 0.4);
+  display: flex; align-items: center; justify-content: center;
+  opacity: 0; transition: opacity var(--transition-base);
+}
+.card:hover .cardOverlay { opacity: 1; }
+.viewProfile {
+  font-family: var(--font-label); font-size: var(--label-md);
+  text-transform: uppercase; letter-spacing: 0.12em; font-weight: 600;
+  color: white; padding: var(--space-3) var(--space-6);
+  border: 1px solid rgba(255,255,255,0.4);
+}
+
+.cardInfo { padding: var(--space-4) 0; display: flex; flex-direction: column; gap: var(--space-3); }
+.cardTop { display: flex; flex-direction: column; gap: 2px; }
+.cardName { font-family: var(--font-headline); font-size: var(--headline-md); font-weight: 500; }
+.cardLocation { font-size: var(--body-sm); color: var(--on-surface-variant); }
+.cardMeta { display: flex; gap: var(--space-2); }
+.cardBio { font-size: var(--body-sm); line-height: 1.5; color: var(--on-surface-variant); }
+.cardStats {
+  display: flex; gap: var(--space-4);
+  font-family: var(--font-label); font-size: var(--label-sm);
+  text-transform: uppercase; letter-spacing: 0.06em;
+  color: var(--on-surface-variant); font-weight: 600;
+}
+
+@media (max-width: 1024px) { .grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 480px) { .grid { grid-template-columns: 1fr; } }

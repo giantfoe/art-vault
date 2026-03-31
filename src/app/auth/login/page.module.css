@@ -1,0 +1,101 @@
+.authContainer {
+  display: flex;
+  min-height: 100vh;
+}
+
+.authIllustration {
+  flex: 1;
+  position: relative;
+  display: none;
+}
+
+.bgImage {
+  filter: brightness(0.6);
+}
+
+.imageOverlay {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 10;
+  text-align: center;
+  width: 80%;
+}
+
+.authContent {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-8);
+  background: var(--surface);
+}
+
+.authFormWrapper {
+  width: 100%;
+  max-width: 400px;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.backLink {
+  font-family: var(--font-label);
+  font-size: var(--label-md);
+  color: var(--on-surface-variant);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  text-decoration: none;
+  margin-bottom: var(--space-8);
+}
+
+.backLink:hover {
+  color: var(--primary);
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+  margin-top: var(--space-8);
+}
+
+.formGroup {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.forgotPassword {
+  text-align: right;
+  margin-top: var(--space-2);
+}
+
+.submitBtn {
+  margin-top: var(--space-4);
+  width: 100%;
+}
+
+.authFooter {
+  text-align: center;
+  margin-top: var(--space-8);
+  padding-top: var(--space-4);
+  border-top: 1px solid var(--surface-variant);
+}
+
+.roleToggle {
+  display: flex;
+  gap: var(--space-2);
+  margin-bottom: var(--space-4);
+}
+
+.roleBtn {
+  flex: 1;
+}
+
+@media (min-width: 992px) {
+  .authIllustration {
+    display: block;
+  }
+}
